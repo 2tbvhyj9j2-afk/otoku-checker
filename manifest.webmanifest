@@ -1,0 +1,15 @@
+{
+  "name": "お得チェッカー",
+  "short_name": "お得チェッカー",
+  "description": "最大3商品を単価や割引、ポイントで比較するアプリ",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f6fa",
+  "theme_color": "#1769aa",
+  "lang": "ja",
+  "icons": [
+    {"src":"./icons/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"./icons/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"}
+  ]
+}
